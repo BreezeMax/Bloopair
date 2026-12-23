@@ -25,6 +25,7 @@ void controllerModuleInit_dualsense(void);
 void controllerModuleInit_dualshock4(void);
 void controllerModuleInit_dualshock3(void);
 void controllerModuleInit_stadia(void);
+void controllerModuleInit_ultimate2(void);
 void controllerModuleInit_switch2(void);
 
 static int configuration_initialized = 0;
@@ -50,6 +51,7 @@ int Configuration_Init(void)
     controllerModuleInit_dualshock4();
     controllerModuleInit_dualshock3();
     controllerModuleInit_stadia();
+    controllerModuleInit_ultimate2();
     controllerModuleInit_switch2();
 
     return 0;

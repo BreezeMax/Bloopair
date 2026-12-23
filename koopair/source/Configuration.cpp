@@ -106,6 +106,7 @@ const std::map<BloopairControllerType, std::string> bloopairControllerTypes = {
     { BLOOPAIR_CONTROLLER_SWITCH2_PRO,           "Switch2-Pro", },
     { BLOOPAIR_CONTROLLER_SWITCH2_GAMECUBE,      "Switch2-Gamecube", },
     { BLOOPAIR_CONTROLLER_STADIA,                "Stadia", },
+    { BLOOPAIR_CONTROLLER_ULTIMATE2,             "8BitDo-Ultimate-2-Wireless", },
 };
 
 const std::map<std::string, BloopairControllerType> bloopairControllerTypeValues = {
@@ -126,6 +127,7 @@ const std::map<std::string, BloopairControllerType> bloopairControllerTypeValues
     { "Switch2-Pro",            BLOOPAIR_CONTROLLER_SWITCH2_PRO },
     { "Switch2-Gamecube",       BLOOPAIR_CONTROLLER_SWITCH2_GAMECUBE },
     { "Stadia",                 BLOOPAIR_CONTROLLER_STADIA },
+    { "8BitDo-Ultimate-2-Wireless", BLOOPAIR_CONTROLLER_ULTIMATE2 },
 };
 
 bool HexToBDA(const std::string& hex, uint8_t* bda)

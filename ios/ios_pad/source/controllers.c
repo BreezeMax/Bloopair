@@ -126,6 +126,7 @@ void controllerInit_dualshock4(Controller* controller);
 void controllerInit_dualshock3(Controller* controller);
 void controllerInit_stadia(Controller* controller);
 void controllerInit_switch2(Controller* controller);
+void controllerInit_ultimate2(Controller* controller);
 
 int initController(uint8_t* bda, uint8_t handle)
 {
@@ -182,6 +183,9 @@ int initController(uint8_t* bda, uint8_t handle)
             info->magic = MAGIC_SWITCH;
 
             controllerInit_switch(controller);
+            return 0;
+        } else if (magic == MAGIC_BLOOPAIR_BLE && vendor_id == 0x2dc8 && product_id == 0x6012) {
+            controllerInit_ultimate2(controller);
             return 0;
         } else if ((vendor_id == 0x045e && product_id == 0x02e0) || // xbox one s controller
                    (vendor_id == 0x045e && product_id == 0x02fd) || // xbox one s controller

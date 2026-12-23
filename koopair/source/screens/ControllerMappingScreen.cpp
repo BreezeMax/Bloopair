@@ -26,6 +26,7 @@
 #include <bloopair/controllers/switch_controller.h>
 #include <bloopair/controllers/xbox_one_controller.h>
 #include <bloopair/controllers/stadia_controller.h>
+#include <bloopair/controllers/ultimate2_controller.h>
 
 namespace
 {
@@ -218,6 +219,31 @@ std::string GetButtonName(BloopairControllerType type, uint8_t button)
                 case SWITCH2_BUTTON_RIGHT: return "\ue07c";
                 case SWITCH2_BUTTON_GL: return "GL";
                 case SWITCH2_BUTTON_GR: return "GR";
+            }
+            break;
+        case BLOOPAIR_CONTROLLER_ULTIMATE2:
+            switch (button) {
+                case ULTIMATE2_UP: return "\ue079";
+                case ULTIMATE2_DOWN: return "\ue07a";
+                case ULTIMATE2_LEFT: return "\ue07b";
+                case ULTIMATE2_RIGHT: return "\ue07c";
+                case ULTIMATE2_A: return "\ue000";
+                case ULTIMATE2_B: return "\ue001";
+                case ULTIMATE2_X: return "\ue002";
+                case ULTIMATE2_Y: return "\ue003";
+                case ULTIMATE2_C: return "C";
+                case ULTIMATE2_Z: return "Z";
+                case ULTIMATE2_L1: return "L1";
+                case ULTIMATE2_R1: return "R1";
+                case ULTIMATE2_L2: return "L2";
+                case ULTIMATE2_R2: return "R2";
+                case ULTIMATE2_L3: return "\ue08a";
+                case ULTIMATE2_R3: return "\ue08b";
+                case ULTIMATE2_L4: return "L4";
+                case ULTIMATE2_R4: return "R4";
+                case ULTIMATE2_SELECT: return "Select";
+                case ULTIMATE2_START: return "Start";
+                case ULTIMATE2_HOME: return "Home";
             }
             break;
         case BLOOPAIR_CONTROLLER_STADIA:

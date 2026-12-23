@@ -45,6 +45,8 @@ typedef enum {
     BLOOPAIR_CONTROLLER_SWITCH2_GAMECUBE,
 
     BLOOPAIR_CONTROLLER_STADIA               = 0x50,
+
+    BLOOPAIR_CONTROLLER_ULTIMATE2            = 0x60,
 } BloopairControllerType;
 
 //! Bloopair Pro Controller buttons.

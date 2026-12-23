@@ -77,6 +77,8 @@ std::string GetNameForBloopairControllerType(BloopairControllerType type)
         return "Switch 2 Gamecube Controller";
     case BLOOPAIR_CONTROLLER_STADIA:
         return "Stadia Controller";
+    case BLOOPAIR_CONTROLLER_ULTIMATE2:
+        return "8BitDo Ultimate 2 Wireless";
     default:
         return "Unknown Pro Controller";
     }
